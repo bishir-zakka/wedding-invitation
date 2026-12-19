@@ -1,170 +1,181 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Wedding Invitation</title>
+
     <style>
-    * {
-        margin: 0;
-        padding: 0;
-        box-sizing: border-box;
-    }
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
 
-    body {
-        background: #064e3b;
-        color: #d4af37;
-        font-family: Georgia, serif;
-        text-align: center;
-        min-height: 100vh;
-    }
-    <div class="invitation">
-        <div class="corner-decoration">✿</div>
-        <div class="corner-decoration second">✿</div>
-    <p class="bismillah">بِسْمِ اللَّهِ الرَّحْمَٰنِ الرَّحِيمِ</p>
-    <h1>Wedding Invitation</h1>
-    <div class="gold-line"></div>
-    <p class="intro">Together with their families</p>
-    <h2>Arch Nazir Yahaya Kaita</h2>
-    <p class="and">AND</p>
-    <div class="gold-line"></div>
+        body {
+            background: #022c22;
+            color: #f5d77a;
+            font-family: Georgia, serif;
+            text-align: center;
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            overflow-x: hidden;
+        }
 
-<p>Joyfully invite you to celebrate their wedding</p>
+        .invitation {
+            position: relative;
+            width: 90%;
+            max-width: 700px;
+            margin: 35px auto;
+            padding: 55px 25px;
+            border: 3px double #d4af37;
+            border-radius: 20px;
+            background:
+                linear-gradient(145deg, #065f46, #022c22);
+            box-shadow: 0 0 35px rgba(212, 175, 55, 0.35);
+            animation: appear 2s ease-in-out;
+        }
 
-<h3>31st December, 2026</h3>
+        .corner-decoration {
+            position: absolute;
+            top: 12px;
+            left: 18px;
+            font-size: 38px;
+            color: #d4af37;
+        }
 
-<p>Time: 08:00 AM – 08:00 PM</p>
+        .corner-decoration.second {
+            top: 12px;
+            left: auto;
+            right: 18px;
+        }
 
-<p class="venue">
-    Venue: Dutsin Safe Lowcost,
-    Opp. Fire Service, Near NEPA Office and Mosque.
-</p>
-    <h2>Fiddousi Adamu Kaka</h2>
-</div>
-.invitation {
-    position: relative;
-    width: 90%;
-    max-width: 700px;
-    margin: 60px auto;
-    padding: 50px 25px;
-    border: 2px solid #d4af37;
-    border-radius: 20px;
-    background: linear-gradient(145deg, #065f46, #022c22);
-    box-shadow: 0 0 30px rgba(212, 175, 55, 0.35);
-}
-    animation: appear 2s ease-in-out;
-}
+        .bismillah {
+            font-size: 28px;
+            margin-bottom: 25px;
+        }
 
-@keyframes appear {
-    from {
-        opacity: 0;
-        transform: translateY(30px);
-    }
-    to {
-        opacity: 1;
-        transform: translateY(0);
-    }
-}
+        h1 {
+            font-size: 38px;
+            margin-bottom: 20px;
+            letter-spacing: 3px;
+            text-shadow: 0 0 12px rgba(212, 175, 55, 0.4);
+        }
 
-h1, h2, h3 {
-    text-shadow: 0 0 12px rgba(212, 175, 55, 0.35);
-}
+        .gold-line {
+            width: 130px;
+            height: 3px;
+            background: #d4af37;
+            margin: 22px auto;
+        }
 
-.venue {
-    margin-top: 20px;
-    line-height: 1.8;
-    padding: 0 10px;
-}
+        .intro {
+            margin: 25px 0;
+            font-style: italic;
+            font-size: 18px;
+        }
 
-p {
-    line-height: 1.8;
-}
-h2 {
-    animation: writeIn 3s ease forwards;
-    opacity: 0;
-}
+        h2 {
+            font-size: 27px;
+            margin: 22px 0;
+            text-shadow: 0 0 12px rgba(212, 175, 55, 0.4);
+            animation: writeIn 3s ease both;
+        }
 
-h2:nth-of-type(1) {
-    animation-delay: 1s;
-}
+        .groom {
+            animation-delay: 1s;
+        }
 
-h2:nth-of-type(2) {
-    animation-delay: 3s;
-}
+        .bride {
+            animation-delay: 3s;
+        }
 
-@keyframes writeIn {
-    from {
-        opacity: 0;
-        clip-path: inset(0 100% 0 0);
-    }
-    to {
-        opacity: 1;
-        clip-path: inset(0 0 0 0);
-    }
-}
-@media (max-width: 600px) {
-    .invitation {
-        width: 94%;
-        margin: 25px auto;
-        padding: 35px 15px;
-    }
+        .and {
+            color: white;
+            letter-spacing: 6px;
+            margin: 15px 0;
+        }
 
-    h1 {
-        font-size: 28px;
-    }
+        h3 {
+            font-size: 25px;
+            margin: 22px 0;
+        }
 
-    h2 {
-        font-size: 21px;
-    }
+        p {
+            line-height: 1.8;
+        }
 
-    .bismillah {
-        font-size: 23px;
-    }
+        .venue {
+            margin-top: 20px;
+            line-height: 1.9;
+            padding: 0 10px;
+        }
 
-    .venue {
-        font-size: 14px;
-    }
-}
-.corner-decoration {
-    position: absolute;
-    top: 10px;
-    left: 15px;
-    font-size: 35px;
-    color: #d4af37;
-    animation: appear 2s ease-in-out;
-}
-.handwriting {
-    display: block;
-    width: 100%;
-    overflow: visible;
-    white-space: normal;
-    opacity: 1;
-    animation: none;
-}
+        @keyframes appear {
+            from {
+                opacity: 0;
+                transform: translateY(30px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
 
-.groom {
-    animation-delay: 1s;
-}
+        @keyframes writeIn {
+            from {
+                opacity: 0;
+                clip-path: inset(0 100% 0 0);
+            }
+            to {
+                opacity: 1;
+                clip-path: inset(0 0 0 0);
+            }
+        }
 
-.bride {
-    animation-delay: 6s;
-}
+        @media (max-width: 600px) {
+            .invitation {
+                width: 94%;
+                margin: 20px auto;
+                padding: 45px 15px;
+            }
 
-@keyframes handwriting {
-    from {
-        width: 0;
-    }
-    to {
-        width: 100%;
-    }
-}
-</style>
+            h1 {
+                font-size: 29px;
+            }
+
+            h2 {
+                font-size: 21px;
+            }
+
+            h3 {
+                font-size: 21px;
+            }
+
+            .bismillah {
+                font-size: 23px;
+            }
+
+            .venue {
+                font-size: 14px;
+            }
+        }
+    </style>
 </head>
 
 <body>
 
     <div class="invitation">
-        <p class="bismillah">بِسْمِ اللَّهِ الرَّحْمَٰنِ الرَّحِيمِ</p>
+
+        <div class="corner-decoration">✿</div>
+        <div class="corner-decoration second">✿</div>
+
+        <p class="bismillah">
+            بِسْمِ اللَّهِ الرَّحْمَٰنِ الرَّحِيمِ
+        </p>
 
         <h1>Wedding Invitation</h1>
 
@@ -172,11 +183,11 @@ h2:nth-of-type(2) {
 
         <p class="intro">Together with their families</p>
 
-        <h2 class="handwriting groom">Arch Nazir Yahaya Kaita</h2>
+        <h2 class="groom">Arch Nazir Yahaya Kaita</h2>
 
         <p class="and">AND</p>
 
-        <h2 class="handwriting bride">Fiddousi Adamu Kaka</h2>
+        <h2 class="bride">Fiddousi Adamu Kaka</h2>
 
         <div class="gold-line"></div>
 
@@ -190,6 +201,7 @@ h2:nth-of-type(2) {
             Venue: Dutsin Safe Lowcost,
             Opp. Fire Service, Near NEPA Office and Mosque.
         </p>
+
     </div>
 
 </body>
