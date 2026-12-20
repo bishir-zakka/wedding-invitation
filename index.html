@@ -213,7 +213,7 @@
     position: absolute;
     width: 55px;
     height: 55px;
-    top: 35%;
+    top: 25%;
     left: 50%;
     z-index: 100;
     pointer-events: none;
@@ -239,17 +239,16 @@
         transform: translate(-100px, 20px) rotate(-15deg);
     }
 }
-        .handwriting-text {
+       .handwriting-text {
     display: inline-block;
     white-space: nowrap;
-    overflow: hidden;
-    width: 0;
-    animation: writeText 3s steps(17, end) forwards;
+    clip-path: inset(0 100% 0 0);
+    animation: writeText 3s linear forwards;
 }
 
 @keyframes writeText {
     to {
-        width: 100%;
+        clip-path: inset(0 0 0 0);
     }
 }
     </style>
